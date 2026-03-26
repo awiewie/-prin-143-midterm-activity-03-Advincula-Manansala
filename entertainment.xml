@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<entertainment xmlns="https://www.example.com"
+               xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:schemaLocation="https://www.example.com entertainment.xsd">
+               
+    <author>Paul Thomas Anderson</author>
+    <rating>8.8</rating>
+    <release>2025</release>
+    <streamservice>HBO Max</streamservice>
+    <title>One Battle After Another</title>
+</entertainment>

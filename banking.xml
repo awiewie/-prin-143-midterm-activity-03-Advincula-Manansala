@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<banking xmlns="https://www.example.com"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://www.example.com banking.xsd">
+
+    <amount>5000.00</amount>
+    <bbranch>Malolos</bbranch>
+    <date>2026-03-26</date>
+    <name>Eliza Schuyler</name>
+    <time>14:49:24</time>
+</banking>

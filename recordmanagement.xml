@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<recordManagement xmlns="https://www.example.com"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:schemaLocation="https://www.example.com recordmanagement.xsd">
+
+    <gender>Female</gender>
+    <id>2434960</id>
+    <name>Zoe S. Advincula</name>
+    <university>CEU</university>
+    <yearlvl>sophomore</yearlvl>
+</recordManagement>

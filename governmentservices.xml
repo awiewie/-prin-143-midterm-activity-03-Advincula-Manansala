@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+
+<governmentServices xmlns="https://www.example.com"
+                    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                    xsi:schemaLocation="https://www.example.com governmentservices.xsd">
+
+    <candidate>Danilo Ramos</candidate>
+    <education>Sta. Isabel Elementary School</education>
+    <formerly>Chairperson of the KMP</formerly>
+    <fundsRaised>24930.00 Php</fundsRaised>
+    <noteableEndorsement>Amihan</noteableEndorsement>
+</governmentServices>

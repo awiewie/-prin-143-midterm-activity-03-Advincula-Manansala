@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+
+<retail xmlns="https://www.example.com"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="https://www.example.com retail.xsd">
+    <batchNumber>5021</batchNumber>
+    <brandName>Olay</brandName>
+    <category>Cosmetics</category>
+    <expiry>2028-05-20</expiry>
+    <price>567.25</price>
+</retail>
